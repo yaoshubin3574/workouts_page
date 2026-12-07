@@ -4,8 +4,8 @@
   <time>2026-12-07T13:26:13Z</time>
  </metadata>
  <trk>
-  <name>Run</name>
-  <type>running</type>
+  <name>Walk</name>
+  <type>walking</type>
   <trkseg>
    <trkpt lat="35.1845420" lon="113.2544770">
     <ele>37.8</ele>
